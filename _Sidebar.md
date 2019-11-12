@@ -5,3 +5,4 @@
 3. [Week 3](https://github.com/HackYourFuture/databases/wiki/Week3)
    - [README](https://github.com/HackYourFuture/databases/wiki/Week3-README)
    - [MAKEME](https://github.com/HackYourFuture/databases/wiki/Week3-MAKEME)
+   - [LESSONPLAN](https://github.com/HackYourFuture/databases/wiki/Week3-LESSONPLAN)
