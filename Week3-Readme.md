@@ -48,21 +48,17 @@ To increase your understanding, study the following materials:
 
 ## 2. Transactions
 
-- A transaction is a set of commands that you want to treat as "one command." It has to either happen in full or not at all.
+A transaction is a set of SQL commands that you want to treat as "one command." It has to either happen in full or not at all.
 
-- A classical example is transferring money from one bank account to another. To do that you have first to withdraw the amount from the source account, and then deposit it to the destination account. The operation has to succeed in full. If you stop halfway, the money will be lost, and that is Very Bad.
+Imagine writing a program for transferring money from one bank account to another. To do that you have first to withdraw the amount from the source account, and then deposit it to the destination account. The operation has to succeed in full. If you there is an error halfway, the money will be lost.
 
-* To start transaction:
-```
-mysql> start;
-OR
-mysql> begin transaction;
-```
-* To commit, use `commit;` and to abort, use `rollback;`
-* Note that `autocommit` variable should be set to false for rollback to work.
-```
-mysql> set autocommit = 0;
-```
+To start transaction in MySQL we use the keyword `begin transaction;`. Then we execute the series of commands. For example, in our money transfer example: `UPDATE account SET balance = balance - 100 WHERE account_no = 987654 ;` then `UPDATE account SET balance = balance + 100 WHERE account_no = 123456 ;`. If there are no errors you can use `commit;` which makes the changes final in the database. If there was an error and you want to abort you can use `rollback;`. This will *undo* all the commands from the transaction.
+
+To increase your understanding, study the following materials:
+
+* [Transaction examples](https://www.w3resource.com/sql/controlling-transactions.php)
+
+
 
 ## 3. SQL injection
 
