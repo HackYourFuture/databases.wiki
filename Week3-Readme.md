@@ -42,7 +42,7 @@ for any dependency A → B, A should be a super key.
 To increase your understanding, study the following materials:
 
 * [Database Normalization in Simple English](https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/)
-* [here] (https://www.studytonight.com/dbms/database-normalization.php)
+* [Database Normalization with examples] (https://www.studytonight.com/dbms/database-normalization.php)
 * [Normalization and normal forms](https://hackr.io/blog/dbms-normalization)
 
 
