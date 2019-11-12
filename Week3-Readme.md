@@ -92,7 +92,9 @@ SET @id = 5;
 EXECUTE example USING @id
 ```
 
+To increase your understanding check the following materials:
 * [What is SQL injection?](https://www.youtube.com/watch?v=ciNHn38EyRc)
+* [Prepared statements](https://www.databasejournal.com/features/mysql/a-guide-to-mysql-prepared-statements-and-parameterized-queries.html)
 
 ## 4. MongoDB
 
