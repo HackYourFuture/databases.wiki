@@ -1,0 +1,7 @@
+1. [Week 1](https://github.com/HackYourFuture/databases/wiki/Week1)
+   - [README](https://github.com/HackYourFuture/databases/wiki/Week1-README)
+   - [MAKEME](https://github.com/HackYourFuture/databases/wiki/Week1-MAKEME)
+2. [Week 2](https://github.com/HackYourFuture/databases/wiki/Week2)
+3. [Week 3](https://github.com/HackYourFuture/databases/wiki/Week3)
+   - [README](https://github.com/HackYourFuture/databases/wiki/Week3-README)
+   - [MAKEME](https://github.com/HackYourFuture/databases/wiki/Week3-MAKEME)
