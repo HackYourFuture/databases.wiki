@@ -11,34 +11,40 @@
 
 ## 1. Normalization
 
-Database Design following normal forms as a convention.
-These normal forms build incrementally.
-E.g. The database is in 3NF if it is already in 2NF and satisfied the
-rules for 3rd normal form. Read [here] (https://www.studytonight.com/dbms/database-normalization.php) for more details.
+When developing the schema of a relational database, one of the most important aspects to be taken into account is to ensure that the duplication is minimized. This is done for 2 purposes:  
+* Reducing the amount of storage needed to store the data.
+* Avoiding unnecessary data conflicts that may creep in because of multiple copies of the same data getting stored.
+Normalization in DBMS
 
-#### 1NF (4 rules)
+Database Normalization is a technique that helps in designing the schema of the database in an optimal manner so as to ensure the above points. The core idea of database normalization is to divide the tables into smaller subtables and store pointers to data rather than replicating it. 
+
+There are various database “Normal” forms. Each normal form (NF) has an importance which helps in optimizing the database to save storage and to reduce redundancies. These normal forms build incrementally. e.g. a database is in 3NF if it is already in 2NF and satisfied the 
+rules for 3rd normal form. Read  for more details.
+
+#### 1st normal form (1NF) (4 rules)
 * Rule 1 : Single valued attributes (each column should have atomic value, no multiple values)
 * Rule 2 : Attribute domain should not change
 * Rule 3 : Unique names for attributes / columns
 * Rule 4 : Order does not matter
-#### 2NF
+#### 2nd normal form (2NF)
 No partial dependency. (i.e. no field should depend on part of the primary key)
 Example
 ```
 Score table (student_ID, subject_ID, score, teacher)
 Subject table (subject_ID, subject Name)
 ```
-#### 3NF
+#### 3rd normal form (3NF)
 No transitive dependency (i.e. no field should depend on non-key attributes).
 
-#### Boyce Codd Normal Form (3.5 NF)
+#### Boyce-Codd normal form (3.5 NF)
 for any dependency A → B, A should be a super key.
 
-### Complicated values to store in MySQL
-    - Storing prices (floating point errors)
-    - Storing dates (datetime vs. timestamp)
-    - datetime : fixed value (joining date of employee): has a calendar date and a wall clock time
-    - timestamp : unix timestamp, seconds elapsed from 1 Jan 1970 00:00 in UTC (takes timezone into consideration)
+To increase your understanding, study the following materials:
+
+* [Database Normalization in Simple English](https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/)
+* [here] (https://www.studytonight.com/dbms/database-normalization.php)
+* [Normalization and normal forms](https://hackr.io/blog/dbms-normalization)
+
 
 ## 2. Transactions
 
@@ -93,6 +99,14 @@ IGOR - still to be determined what technology in particular
 ### Understanding the asynchronous nature of database queries
 Jim (@remarcmij) wrote these [excellent demo programs](https://github.com/remarcmij/database_examples)
 for better understanding. Do check them out.
+
+
+### Complicated values to store in MySQL
+    - Storing prices (floating point errors)
+    - Storing dates (datetime vs. timestamp)
+    - datetime : fixed value (joining date of employee): has a calendar date and a wall clock time
+    - timestamp : unix timestamp, seconds elapsed from 1 Jan 1970 00:00 in UTC (takes timezone into consideration)
+
 
 ## Reference Material
 
