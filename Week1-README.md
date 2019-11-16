@@ -3,7 +3,7 @@
 Information is something that adds knowledge. It tells you something you didn't know before.
 For example:
 
-*"At 9:30 on sunday november 10th 2019 Wouter Kleijn was walking on the Sarphatistraat in Amsterdam."*
+*"At 9:30 on Sunday November 10th 2019 Wouter Kleijn was walking on the Sarphatistraat in Amsterdam."*
 
 This is information because it adds knowledge: you now know where Wouter was at a particular point
 in time.
@@ -21,7 +21,7 @@ It's much easier if you structure it this way:
 A database will allow you to store structured information and at a later point in time 
 retrieve that information again. 
 You can ask the database: 
-*"Who was walking on the Sarphatistraat on november the 10th 2019?"*
+*"Who was walking on the Sarphatistraat on November the 10th 2019?"*
 and the database will tell us: *"Wouter Kleijn"*.
 
 ## Entities & Relationships
@@ -90,7 +90,7 @@ The client then creates a TCP connection (if you're interested in some more deta
 To do this the client needs to know:
 
 - the server's address 
-  - an ip address like *192.168.1.5* 
+  - an IP address like *192.168.1.5* 
   - or a name like *my-db-server*
 - a username 
 - a password 
@@ -102,3 +102,51 @@ information in a reliable and structured way. The database
 will ensure your information is stored safely (if setup correctly), with
 a high degree of reliability. The database also allows you to structure your
 information in such a way that we're able to find what we're looking for.
+
+## What is SQL
+
+SQL (Structured Query Language) is a programming language used
+for managing the data that is stored in a DBMS (DataBase Management System).
+There are several implementations (software) of DBMS.
+Each software provides its own query language. For this course, you will
+learn MySQL.
+
+## What are datatypes
+
+When you store data in MySQL, each datum (singular of the word data)
+needs to be associated with its type. For example numbers like 42, 1636 or -345
+are all associated with the type `int`. Following is the list of
+most frequently used data types.
+
+| Type      | Description                                    | Example Value          |
+|---------- |------------------------------------------------|------------------------|
+| int       | Numbers                                        | 42                     |
+| float     | Decimal numbers                                | 3.14                   |
+| varchar(N)| String with variable maximum of N characters   | "Dragon"               |
+| text      | String with fixed maximum of 65535  characters | "Positive"             |
+| datetime  | Store date and time without timezone           | 2019-01-01 22:10:23    |
+| timestamp | Store date with timezone (e.g. last login)     | 2019-01-01 22:10:23 UTC|
+| BLOB      | Store binary files                             | an image               |
+
+There are many more data types. You can read about them [here](https://www.w3resource.com/mysql/mysql-data-types.php)
+
+
+## Using SQL to CRUD (Create, Read, Update, Delete)
+
+With the knowledge of all the datatypes, you can now create tables that contain the
+data with these datatypes.
+Tables contain columns and columns have datatypes. For example, in a column with names of students,
+you cannot have numbers.
+
+* MySQL provides a `CREATE TABLE` statement that creates a table with columns.
+You can choose the table name, column names but you have to choose the pre-defined datatypes
+supported by MySQL. For example, a column `Registration number` cannot have the data type number.
+It must use `int` because it represents the numeric datatype.
+
+* MySQL provides `SELECT` statement which reads (columns and rows) from a table
+with or without filtration.
+
+* MySQL provides `UPDATE` statement which changes the contents of (columns and rows of) a table.
+
+* MySQL provides `DELETE` statement which can delete rows of tables.
+In order to delete columns, you need to use `ALTER` and `DROP` statements.
