@@ -1,15 +1,15 @@
 ## What is information?
 
-Information is something that adds knowledge. It tells us something we didn't know before.
+Information is something that adds knowledge. It tells you something you didn't know before.
 For example:
 
 *"At 9:30 on sunday november 10th 2019 Wouter Kleijn was walking on the Sarphatistraat in Amsterdam."*
 
-This is information because it adds knowledge: we now know where Wouter was at a particular point
+This is information because it adds knowledge: you now know where Wouter was at a particular point
 in time.
 For a computer this might be a bit difficult to understand though because it is just an
 English sentence. 
-It's much easier if we structure it this way:
+It's much easier if you structure it this way:
 
 - Address: 
     - Street: Sarphatistraat
@@ -18,37 +18,37 @@ It's much easier if we structure it this way:
 - When: 2019-11-10T09:30:00+01:00 (+01:00 refers to the Amsterdam timezone)
 - Activity: Walking
 
-A database will allow us to store structured information and at a later point in time 
+A database will allow you to store structured information and at a later point in time 
 retrieve that information again. 
-We can ask the database: 
+You can ask the database: 
 *"Who was walking on the Sarphatistraat on november the 10th 2019?"*
 and the database will tell us: *"Wouter Kleijn"*.
 
 ## Entities & Relationships
 
-We abstract to make sense of the world. We do it everywhere, all the time. Even without thinking about it.
+You abstract (generalize) to make sense of the world. You do it everywhere, all the time. Even without thinking about it.
 As Zachery Tellman states: "To abstract is to treat things which are different as equivalent".
-We speak of a dog called Bello, and since it's a dog we also know that Bello is an animal and a pet.
-This is not something that Bello will tell us, we humans made all this up.
+You speak of a dog called Bello, and since it's a dog you also know that Bello is an animal and a pet.
+This is not something that Bello will tell you, humans made all this up.
 Dog, animal, pet, humans, all these are abstractions.
 
 One way of abstracting is to think of entities and their relationships.
 An entity is an abstraction. It represents a certain category of things, like: 
 humans, women, men, animals, pets, broken bicycles, chairs, music, teachers, chewing gum, and planets.
-We can think of a **pet** as an entity that has a relationship to another entity **human**, its owner.
-More formally we can say a **human** owns **zero or more** **pets**.
+You can think of a **pet** as an entity that has a relationship to another entity **human**, its owner.
+More formally you can say a **human** owns **zero or more** **pets**.
 
-When creating an application we need to think of all the entities and their relationships
-that are relevant to our application, we call this the application's **domain**. 
-Together these entities and relationships form the **domain model** for our application.
+When creating an application you need to think of all the entities and their relationships
+that are relevant to our application, you call this the application's **domain**. 
+Together these entities and relationships form the **domain model** for your application.
 
 ## What is a database?
 
 A database's primary purpose is to provide a mechanism for storing and retrieving structured information.
 There are many different types of databases but they all provides these two capabilities.
 
-If we just consider these two properties (information storage and retrieval)
-we could implement a database using just a JavaScript array:
+If you just consider these two properties (information storage and retrieval)
+you could implement a database using just a JavaScript array:
 
 1. Information storage. Pushing onto the array adds knowledge:
 
@@ -63,16 +63,16 @@ const musicians = [
 musicians.push("Steve Lehman");
 ```
 
-2. Information access. Using the `[]` operator we can access what was previously stored:
+2. Information access. Using the `[]` operator you can access what was previously stored:
 ```
 console.log(musicians[0]); // prints: 'John Coltrane'
 ```
 
 While this JavaScript database is a nice and simple example, 
-we'll focus primarily on much more sophisticated relational databases, in particular MySQL.
+You will focus primarily on much more sophisticated relational databases, in particular MySQL.
 
-In a relational database we model entities in terms of tables (think spreadsheets)
-and we model relationships between those tables.
+In a relational database you model entities in terms of tables (think spreadsheets)
+and you model relationships between those tables.
 A relationship can be one of the three following types:
 
 1. One-to-one, for example: *"a **person** has one **profile**"*
@@ -96,9 +96,9 @@ To do this the client needs to know:
 - a password 
 - the name of the database
 
-The client would be our web application talking to the database.
-The reason why we would want to use a database is that we can store
+The client would be your web application talking to the database.
+The reason why you would want to use a database is that you can store
 information in a reliable and structured way. The database
-will ensure our information is stored safely (if setup correctly), with
-a high degree of reliability. The database also allows us to structure our
+will ensure your information is stored safely (if setup correctly), with
+a high degree of reliability. The database also allows you to structure your
 information in such a way that we're able to find what we're looking for.
