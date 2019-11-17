@@ -1,3 +1,48 @@
+## Before you start
+### Pre-Class Preparation
+
+1. Install MySQL using the following [official docs](https://dev.mysql.com/downloads/mysql/)
+2. MAC users may install Brew Package Manager via `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` then use `brew install mysql`
+
+### MySQL setup
+
+This setup assumes MySQL version 8.0.
+Windows users should use **Microsoft MySQL Command Line** client.
+Linux and MAC users should use **gnome-terminal** and **Terminal** respectively.
+**Microsoft MySQL Command Line** client gives you a **msql>** prompt after typing in your root password.
+Note that this password is the one you used for root user of the mysql.
+Linux and MAC users can execute `mysql -uroot -p` and then type the password.
+Following commands should be run under the **mysql>** prompt:
+
+```
+mysql> create user 'hyfuser'@'localhost' identified with mysql_native_password by 'hyfpassword';
+
+# If this does not work try the alternative command:
+mysql> create user 'hyfuser'@'localhost' identified by 'hyfpassword';
+
+# This command creates a user 'hyfuser' with password 'hyfpassword' for
+# the database server at 'localhost'
+
+mysql> grant all privileges on *.* to 'hyfuser'@'localhost';
+# This command gives all permissions to user 'hyfuser'.
+# (*.*) means every table of every database.
+
+mysql> create database userdb;
+#This command creates a database 'userdb'
+```
+
+### Node setup
+
+This setup assumes that you have Node.js 0.6 or higher.
+We use **mysqljs** driver which can be installed using `npm install mysql`
+
+### Verification of the correct setup
+
+Run `node connection-test.js` from VScode(Windows) or the terminal(Linux or MAC).
+The output should be `The solution is: 2`.
+connection-test.js can be found in the Week1 folder.
+
+
 ## What is information?
 
 Information is something that adds knowledge. It tells you something you didn't know before.
@@ -150,3 +195,14 @@ with or without filtration.
 
 * MySQL provides `DELETE` statement which can delete rows of tables.
 In order to delete columns, you need to use `ALTER` and `DROP` statements.
+
+
+## Database dump
+
+A database dump (aka SQL dump) contains a record of the table structure
+and/or the data from a database and is usually in the form of a list of SQL statements.
+(An example file named `world.sql` is present in the Week1 folder)
+
+1. Collecting the dump of an existing database from terminal `mysqldump -uroot -p database_name > dump-file.sql`
+2. Applying the dump from mysql command prompt (`mysql>`) `source /path/to/the/dump/file`
+3. Applying the dump from the terminal(with generally a dollar prompt `$`) `mysql -uroot -p [database] < /path/to/the/dump/file`
