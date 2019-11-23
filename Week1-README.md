@@ -1,10 +1,12 @@
-## Before you start
-### Pre-Class Preparation
+This document is divided into two parts.
+First is the pre-class preparation and the second is the reading material.
+
+# Pre-Class Preparation
 
 1. Install MySQL using the following [official docs](https://dev.mysql.com/downloads/mysql/)
 2. MAC users may install Brew Package Manager via `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` then use `brew install mysql`
 
-### MySQL setup
+## MySQL setup
 
 This setup assumes MySQL version 8.0.
 Windows users should use **Microsoft MySQL Command Line** client.
@@ -31,7 +33,7 @@ mysql> create database userdb;
 #This command creates a database 'userdb'
 ```
 
-### Node setup
+## Node setup
 
 This setup assumes that you have Node.js 0.6 or higher.
 We use **mysqljs** driver which can be installed using `npm install mysql`
@@ -42,6 +44,7 @@ Run `node connection-test.js` from VScode(Windows) or the terminal(Linux or MAC)
 The output should be `The solution is: 2`.
 connection-test.js can be found in the Week1 folder.
 
+# Reading material
 
 ## What is information?
 
