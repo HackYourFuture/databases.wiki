@@ -111,12 +111,12 @@ Demo program `sql-injection.js` is in the `Week3` folder.
 
 Consider the following query `query = 'SELECT name, salary FROM employees where id = '+user_input;`. A hacker could use SQL injection in two ways:
 
-** Injection to get more information **
+**Injection to get more information **
 
 If `user_input` is `101 OR 1=1`, then the query is `SELECT name, salary FROM employees where id = 101 OR 1=1;`. This will return all records because 1=1 is always true. In this way, a user could extract information from the database that he might not be supposed to access.
 
 
-** Injection to destroy the database**
+**Injection to destroy the database**
 
 If `user_input` is `101; DROP database mydb`, then the system will treat this as two separate queries (since `;` is treated as a delimiter). The first query is the harmless `SELECT` command but the other query is the `DROP` command. This would... I think you get the point. To keep it short just remember that SQL injection is really dangerous.
 
