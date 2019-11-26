@@ -16,6 +16,8 @@ When developing the schema of a relational database, one of the most important a
 * Avoiding unnecessary data conflicts that may creep in because of multiple copies of the same data getting stored.
 Normalization in DBMS
 
+![if you dont do database normalization you will have a bad time](https://i.imgflip.com/1uidqc.jpg)
+
 Database Normalization is a technique that helps in designing the schema of the database in an optimal manner so as to ensure the above points. The core idea of database normalization is to divide the tables into smaller subtables and store pointers to data rather than replicating it. 
 
 There are various database “Normal” forms. Each normal form (NF) has an importance which helps in optimizing the database to save storage and to reduce redundancies. These normal forms build incrementally. e.g. a database is in 3NF if it is already in 2NF and satisfied the 
@@ -51,6 +53,8 @@ To increase your understanding, study the following materials:
 A transaction is a set of SQL commands that you want to treat as "one command." It has to either happen in full or not at all.
 
 Imagine writing a program for transferring money from one bank account to another. To do that you have first to withdraw the amount from the source account, and then deposit it to the destination account. The operation has to succeed in full. If you there is an error halfway, the money will be lost.
+
+![he did not use transactions](https://i.imgflip.com/3hkxnl.jpg)
 
 To start transaction in MySQL we use the keyword `begin transaction;`. Then we execute the series of commands. For example, in our money transfer example: `UPDATE account SET balance = balance - 100 WHERE account_no = 987654 ;` then `UPDATE account SET balance = balance + 100 WHERE account_no = 123456 ;`. If there are no errors you can use `commit;` which makes the changes final in the database. If there was an error and you want to abort you can use `rollback;`. This will *undo* all the commands from the transaction.
 
