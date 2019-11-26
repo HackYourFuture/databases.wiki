@@ -13,4 +13,8 @@ Can you help us to normalize the database? Write a single javascript file with c
 
 ## Exercise 2 : Transactions
 
+In this exercise you will use the company database. 
+
+It turns out that many department are adopting a flat structure. In this flat structure, there is one manager for the department and everyone reports to him. There are no middle-managers. You need to write a javascript function that access as parameters a department number and employee number `function flatify(dept_no, emp_no)`. The function then updates the database and makes this employee a manager for the department and also sets all employees in that department to report to him. Because the function uses two queries make sure to use transactions. In case of an error rollback the transaction.
+
 ## Exercise 3 : SQL injection
