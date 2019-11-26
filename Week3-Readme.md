@@ -103,9 +103,9 @@ To increase your understanding, study the following materials:
 
 When writing SQL queries, often part of the query is based on user input (either in a text field or via an http request).
 A malicious user can tweak the input so as to acquire more information from the database or
-to destroy the database (literally!). This is a very common form of hacker attack and is not difficult to do. Before I show you how to do this let me state the obvious:
+to destroy the database (literally!). This is a very common form of hacker attack and is not difficult to do. Before I show you how to do this a short disclaimer:
 
-**!! DON'T TRY THIS AT HOME, SQL INJECTION IS ILLEGAL! **
+**!!! DON'T TRY THIS AT HOME, SQL INJECTION IS ILLEGAL !!!**
 
 Demo program `sql-injection.js` is in the `Week3` folder.
 
