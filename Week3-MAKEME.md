@@ -7,6 +7,12 @@ In this exercise you will use the ´company´ database.
 
 HR wants to keep track of the skills of different employees. For this, they suggest adding a ´skills´ column in the ´employee´ database. The idea is to write the skills as a string, for example: "Node.JS, SQL, React" or "SCRUM, product management" etc. 
 
+| emp_no | emp_name | salary | reports_to | skills |
+|--------|----------|--------|------------|--------|
+| 1| John | 5000 | | SCRUM, product management|
+| 2| Daenerys | 3000 | 1 | Node.JS, SQL, React |
+
+
 You know that this is not good database design so you suggest an alternative approach that complies with database normal forms. 
 
 Hint: you need to add extra table(s).
