@@ -43,7 +43,7 @@ This table violates rule 1 because the column for telephone numbers has multiple
 #### 2nd normal form (2NF)
 There is only one rule for second normal form: no non-prime attribute should be functionally dependent on any proper subset of a candidate key. 
 
-Can you believe that your teacher had to memorize this definition by heart? What a waste of brain capacity. In Hack Your Future we will not ask you to memorize things. Instead let us try and understand what this really means by looking at an example:
+You do not need to memorize this very formal definition. Instead let us try and understand what this really means by looking at an example:
 
 | Manufacturer |	Model	| Manufacturer country |
 |-------------|-------------|---------|
