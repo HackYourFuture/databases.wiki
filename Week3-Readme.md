@@ -153,6 +153,7 @@ A schema need not be enforced or even exist
 ## 5. Non-relational vs. relational
 
 https://www.mongodb.com/blog/post/transitioning-from-relational-databases-to-mongodb
+
 In Mongo, one record looks like this json object
 
 > {  "_id" : ObjectId("528ba7691738025d11aab772"), 
@@ -160,7 +161,7 @@ In Mongo, one record looks like this json object
 > "proj_name" : "HackYourDatabase", 
 > "project_tags" : [ "lastyear,backend, javascript, nosql" ]  }
 
-In mysql it would be
+In mysql it needs a table, and then the following row
 
 | proj_no | proj_name | start_date |  project_tags
 |---|---|---|---
@@ -189,8 +190,8 @@ Oh no! We lost integrity!
 In week 1, you used a mysql database that was 3 tables: cities, countries, and countrylanguage. 
 We are going to migrate these tables into your Atlas mongodb account
 
-    select * into outfile 'cities.csv' FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' from cities;
-    select * into outfile 'countries.csv' FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' from countries;
+    select * into outfile 'city.csv' FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' from city;
+    select * into outfile 'country.csv' FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' from country;
     select * into outfile 'countrylanguage.csv' FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' from countrylanguage;
 
 Then in atlas , follow [add my own data](https://docs.atlas.mongodb.com/getting-started/#insert-data-into-your-cluster) to import the csv data into new collections. 
