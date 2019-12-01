@@ -1,0 +1,3 @@
+...
+
+In preparation for Week 3 class, create an mongodb-atlas [account](https://docs.mongodb.com/guides/cloud/atlas/)
