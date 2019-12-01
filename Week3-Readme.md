@@ -162,12 +162,12 @@ In Mongo, one record looks like this json object
 
 In mysql it would be
 | proj_no | proj_name | start_date |  project_tags
-|--|--|--|--|--|--|--|--|
+|---|---|---|---|---|---|---|---|---|---
 | 123 | “HackYourDatabase” | “2019-12-30” | "lastyear,  backend, javascript, nosql"  |  |
 
 Better, in first normal form
 | proj_no | proj_name | start_date |  project_tag
-|--|--|--|--|--|--|--|--|
+|---|---|---|---|---|---|---|---|---|---
 | 123 | “HackYourDatabase” | “2019-12-30” | "lastyear"  |  |
 |123 | “HackYourDatabase” | “2019-12-30” | "backend"
 |123 | “HackYourDatabase” | “2019-12-30” | "javascript"
@@ -177,7 +177,7 @@ What happens if I want to update the name of the project? (a peculiar way to do 
     UPDATE proj_name = "HackYourMongo"  where proj_no = 123  and  project_tag = "backend" 
 
 | proj_no | proj_name | start_date |  project_tag
-|--|--|--|--|--|--|--|--|
+|---|---|---|---|---|---|---|---|---|---
 | 123 | “HackYourDatabase” | “2019-12-30” | "lastyear"  |  |
 |123 | “HackYourMongo” | “2019-12-30” | "backend"
 |123 | “HackYourDatabase” | “2019-12-30” | "javascript"
