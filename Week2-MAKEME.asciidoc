@@ -1,3 +1,7 @@
 ...
+Using the world database
+i) Amongst the countries with more than 50% Arabic speakers, what is the average percentage Arabic speakers
+ii) List the top 10 cities of Western Europe in descending order of population
+...
 
-In preparation for Week 3 class, create an mongodb-atlas [account](https://docs.mongodb.com/guides/cloud/atlas/)
+In preparation for Week 3 class, create an mongodb-atlas [account](https://docs.mongodb.com/guides/cloud/atlas/)  You will need this to follow along in class
