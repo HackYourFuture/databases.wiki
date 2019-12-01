@@ -48,3 +48,35 @@ Give an example of a value that can be passed as ´name´ that would take advant
 
 Rewrite the function so that it is no longer vulnerable to SQL injection and submit your code.
 
+
+## Exercise 4 : Mongo CRUD
+Use the import of the [world](https://github.com/HackYourFuture/databases/blob/master/Week1/databases/world.sql) database into [Atlas](https://www.mongodb.com/cloud/atlas) (haha!) shown in class.
+CRUD stands for Create, Read, Update, Delete
+You will 
+i) Create a new record (document) for a new city (your home town, say)
+ii) Update that record with a new population
+iii) Read the document that you just updated in two ways : finding by the city name, and then by the country code
+iv) Delete the city
+
+You will do the above steps in the database directly (A), and then using node.js libraries mongoose and express (B).
+
+A) Submit the 5 mongodb commands in a file called `mongoqueries.txt`
+B) You will edit the code from your *own* Week 3 Node.js homework by creating a new branch. 
+
+    git checkout my-week3-nodejs-branch-already-existed
+    git checkout -b dbweek3-mongo-new-branchname
+
+Require mongoose.  Create a new route which allows you to CRUD the above.  Use your atlas connection details. Follow https://alligator.io/nodejs/crud-operations-mongoose-mongodb-atlas/ . When done, commit and make a pull request to your own repository:
+
+    git push -u origin
+    git request-pull my-week3-nodejs-branch-already-existed origin dbweek3-mongo-new-branchname
+
+Find the pull request in github, assign the homework grader to notify them, and copy the url to the TOP of your makeme file 
+```
+cd databases/Week3
+{ echo -n 'https://github.com/MYGITHUBNAME/Node.js/pull/123456/files '; cat MAKEME.md; } > MAKEME.md
+```
+## Exercise 5 : Relational vs Not-Only-SQL
+Add a 6th and 7th query to `mongoqueries.txt` which answer
+i) Amongst the countries with more than 50% Arabic speakers, what is the average percentage Arabic speakers? Use [this mongo sql comparison](https://docs.mongodb.com/manual/reference/sql-aggregation-comparison/)
+ii) List the top 10 cities of Western Europe in descending order of population. If aggregation pipelines were covered in class, follow https://stackoverflow.com/questions/35583569/mongodb-aggregation-with-lookup-limit-some-fields-to-return-from-query .  Otherwise, use the `lookup` [function]( https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/#lookup-single-equality)  .  You can also choose instead to do this in node & mongo
