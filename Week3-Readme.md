@@ -156,10 +156,12 @@ https://www.mongodb.com/blog/post/transitioning-from-relational-databases-to-mon
 
 In Mongo, one record looks like this json object
 
-> {  "_id" : ObjectId("528ba7691738025d11aab772"), 
-> "proj_no" : "123", 
-> "proj_name" : "HackYourDatabase", 
-> "project_tags" : [ "lastyear,backend, javascript, nosql" ]  }
+> {  
+>  "_id" : ObjectId("528ba7691738025d11aab772"), 
+>  "proj_no" : "123", 
+>  "proj_name" : "HackYourDatabase", 
+>  "project_tags" : [ "lastyear,backend, javascript, nosql" ]  
+> }
 
 In mysql it needs a table, and then the following row
 
@@ -167,7 +169,7 @@ In mysql it needs a table, and then the following row
 |---|---|---|---
 | 123 | “HackYourDatabase” | “2019-12-30” | "lastyear,  backend, javascript, nosql"
 
-Better, in first normal form
+Better, in first normal form:
 
 | proj_no | proj_name | start_date |  project_tag
 |---|---|---|---
@@ -184,6 +186,7 @@ What happens if I want to update the name of the project? (a peculiar way to do 
 | 123 | “HackYourDatabase” | “2019-12-30” | "lastyear"  
 |123 | “HackYourMongo” | “2019-12-30” | "backend"
 |123 | “HackYourDatabase” | “2019-12-30” | "javascript"
+
 Oh no! We lost integrity!
 
 ### Preparing you for the homework: 
@@ -196,7 +199,7 @@ We are going to migrate these tables into your Atlas mongodb account
 
 Then in atlas , follow [add my own data](https://docs.atlas.mongodb.com/getting-started/#insert-data-into-your-cluster) to import the csv data into new collections. 
 
-We have migrated this database to mongodb, and you will perform CRUD operations and aggregations on them. Also queries with joins (you will see perhaps how hard this is). 
+For homework, you will perform CRUD operations and aggregations on them. Also queries with joins (you will see perhaps how hard this is). 
 
 <!---Beware! You will be using a database that is shared between all users, so please leave the database in its original state. When you create and update the cities table, you will use your home city or suburb (or an imaginary one!)  --->
 
