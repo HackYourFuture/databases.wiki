@@ -73,7 +73,7 @@ Require mongoose.  Create a new route which allows you to CRUD the above.  Use y
     git push -u origin
     git request-pull my-week3-nodejs-branch-already-existed origin dbweek3-mongo-new-branchname
 
-Find the pull request in github, assign the homework grader to notify them, and copy the url to the TOP of your makeme file 
+Find the pull request (PR) in github.com, *assign* the homework grader to notify them (first add them as collaborator to your repo in Settings). And copy the url of the PR to the TOP of your makeme file 
 ```
 cd databases/Week3
 { echo -n 'https://github.com/MYGITHUBNAME/Node.js/pull/123456/files '; cat MAKEME.md; } > MAKEME.md
